@@ -1,0 +1,15 @@
+{
+  "name": "kachabazar-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live-sync backend for Kachabazar List (Cloudflare Worker + Durable Object over WebSockets).",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
